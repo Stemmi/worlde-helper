@@ -34,9 +34,10 @@
   },
   "resolutions": {
     "brace-expansion": "^5.0.12",
-    "minimatch": "^11.0.1",
+    "cross-spawn": "^7.1.2",
+    "minimatch": "~11.0.10",
     "undici": "^8.12.2",
-    "tar": "^7.5.16"
+    "tar": "~8.0.0"
   },
   "packageManager": "yarn@4.19.0"
 }
